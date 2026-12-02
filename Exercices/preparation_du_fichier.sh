@@ -1,3 +1,5 @@
+#!/bin/bash
+
 if [ $# -ne 1 ]; then
     echo "erreur: veuillez saisir le chemin du fichier" >&2
     exit 1
